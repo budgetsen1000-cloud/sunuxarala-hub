@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="630" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B132B"/>
+      <stop offset="60%" stop-color="#060B1A"/>
+      <stop offset="100%" stop-color="#020617"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(220 140) rotate(35) scale(480 340)">
+      <stop stop-color="#00F5D4" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#00F5D4" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(980 510) rotate(-20) scale(460 320)">
+      <stop stop-color="#FF6B35" stop-opacity="0.2"/>
+      <stop offset="1" stop-color="#FF6B35" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect width="1200" height="630" fill="url(#glow1)"/>
+  <rect width="1200" height="630" fill="url(#glow2)"/>
+  <rect x="80" y="80" width="1040" height="470" rx="36" fill="#FFFFFF" fill-opacity="0.06" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="2"/>
+  <rect x="136" y="138" width="196" height="42" rx="21" fill="#FFFFFF" fill-opacity="0.1" stroke="#FFFFFF" stroke-opacity="0.2"/>
+  <text x="234" y="165" text-anchor="middle" fill="#00F5D4" font-family="Inter, system-ui, sans-serif" font-size="20" font-weight="600">@SunuXarala</text>
+  <text x="136" y="268" fill="#FFFFFF" font-family="Plus Jakarta Sans, system-ui, sans-serif" font-size="76" font-weight="800" letter-spacing="-2">SunuXarala</text>
+  <text x="136" y="328" fill="#E2E8F0" font-family="Inter, system-ui, sans-serif" font-size="28" font-weight="500">Astuces informatiques — Apprends. Construis. Innove.</text>
+  <text x="136" y="388" fill="#94A3B8" font-family="Inter, system-ui, sans-serif" font-size="22">Des outils simples, rapides et gratuits pour réussir ses études,</text>
+  <text x="136" y="420" fill="#94A3B8" font-family="Inter, system-ui, sans-serif" font-size="22">et des solutions Pro pour gérer son business.</text>
+  <rect x="136" y="466" width="180" height="42" rx="21" fill="#00F5D4" fill-opacity="0.14" stroke="#00F5D4" stroke-opacity="0.45"/>
+  <text x="226" y="493" text-anchor="middle" fill="#00F5D4" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600">Applis Gratuites</text>
+  <rect x="336" y="466" width="160" height="42" rx="21" fill="#FF6B35" fill-opacity="0.14" stroke="#FF6B35" stroke-opacity="0.45"/>
+  <text x="416" y="493" text-anchor="middle" fill="#FF6B35" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="600">Solutions Pro</text>
+  <text x="1064" y="494" text-anchor="end" fill="#64748B" font-family="Inter, system-ui, sans-serif" font-size="20">Dakar, Sénégal</text>
+</svg>
