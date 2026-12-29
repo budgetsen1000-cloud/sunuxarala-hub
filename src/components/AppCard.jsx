@@ -1,4 +1,4 @@
-import { AppIcon, WhatsAppIcon } from './Icons'
+import { AppIcon } from './Icons'
 
 export function AppCard({ app, href, variant = 'free' }) {
   const isPro = variant === 'pro'
@@ -55,7 +55,6 @@ export function AppCard({ app, href, variant = 'free' }) {
         <span
           className={`inline-flex w-full items-center justify-center gap-2 rounded-2xl px-4 py-3 text-sm font-semibold transition-all duration-200 ${ctaClasses}`}
         >
-          {isPro && <WhatsAppIcon className="h-4 w-4 shrink-0" />}
           <span>{app.ctaLabel}</span>
           <span
             aria-hidden="true"

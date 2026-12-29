@@ -94,7 +94,7 @@ export default function App() {
                 <AppCard
                   key={app.id}
                   app={app}
-                  href={buildWhatsAppUrl(app.whatsappMessage)}
+                  href={app.url}
                   variant="pro"
                 />
               ))}

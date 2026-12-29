@@ -50,9 +50,8 @@ export const apps = {
       icon: 'store',
       description:
         'Gestion rapide des ventes, entrées/sorties et bilan journalier pour boutiques et commerçants.',
-      ctaLabel: 'Demander un accès sur WhatsApp',
-      whatsappMessage:
-        "Bonjour SunuXarala, je souhaite demander un accès à l'application Pro « Carnet de Caisse ».",
+      url: 'https://carnet-caisse-eight.vercel.app',
+      ctaLabel: "Ouvrir l'appli",
     },
     {
       id: 'carnet-d-atelier',
@@ -61,9 +60,8 @@ export const apps = {
       icon: 'scissors',
       description:
         'Suivi des commandes, clients, acomptes et livraisons pour artisans, couturiers et ateliers.',
-      ctaLabel: 'Demander un accès sur WhatsApp',
-      whatsappMessage:
-        "Bonjour SunuXarala, je souhaite demander un accès à l'application Pro « Carnet d'Atelier ».",
+      url: 'https://carnet-atelier-alpha.vercel.app',
+      ctaLabel: "Ouvrir l'appli",
     },
   ],
 }
